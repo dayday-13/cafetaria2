@@ -1,0 +1,89 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8f0;
+    color: #4b3f2f;
+  }
+  
+  header {
+    background-color: #d88c6e;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  nav {
+    background-color: #f0e0d6;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #4b3f2f;
+    font-weight: bold;
+  }
+  
+  section {
+    padding: 2rem;
+    max-width: 700px;
+    margin: auto;
+  }
+  
+  h2 {
+    border-bottom: 2px solid #d88c6e;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li {
+    padding: 0.5rem 0;
+    font-size: 1.2rem;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    margin-top: 1rem;
+    font-weight: bold;
+  }
+  
+  input, select, textarea {
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  button {
+    margin-top: 1.5rem;
+    padding: 0.7rem;
+    background-color: #d88c6e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #c07a5f;
+  }
+  
+  footer {
+    background-color: #4b3f2f;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+  
